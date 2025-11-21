@@ -2,7 +2,9 @@ export default function Home() {
   return (
     <section className='py-32'>
       <div className='container'>
-        <h1 className='text-3xl font-semibold'>NextJs 16 + Shadcn</h1>
+        <h1 className='text-3xl font-semibold'>
+          NextJs 16 + Shadcn - Clerk Auth
+        </h1>
       </div>
     </section>
   )

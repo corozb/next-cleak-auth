@@ -1,5 +1,7 @@
 import Logo from '@/components/logo'
+import { SignInButton, SignedIn, SignedOut, UserButton } from '@clerk/nextjs'
 import { ThemeToggle } from '@/components/theme-toggle'
+import { Button } from './ui/button'
 
 export default function Header() {
   return (
@@ -7,7 +9,17 @@ export default function Header() {
       <div className='container'>
         <div className='flex items-center justify-between'>
           <Logo />
-          <ThemeToggle />
+          <div className='flex items-center justify-center gap-6'>
+            <ThemeToggle />
+            <SignedOut>
+              <SignInButton>
+                <Button>Sign in</Button>
+              </SignInButton>
+            </SignedOut>
+            <SignedIn>
+              <UserButton />
+            </SignedIn>
+          </div>
         </div>
       </div>
     </header>
